@@ -10,7 +10,7 @@
 
 Connect AI assistants (Claude, Codex, Cursor, Windsurf, VS Code, …) to your CX Hub contact center through the [Model Context Protocol](https://modelcontextprotocol.io/).
 
-**113 tools in 11 groups:** call center & PBX, tickets, contacts, omnichannel chat (Zalo, Facebook, Telegram, LiveTalk), agents & notifications, webhooks, auto call, text-to-speech, AI chatbots / SmartAgent callbots, and Flow automation.
+**111 tools in 10 groups:** call center & PBX, tickets, contacts, omnichannel chat (Zalo, Facebook, Telegram, LiveTalk), agents & notifications, webhooks, text-to-speech, AI chatbots / SmartAgent callbots, and Flow automation.
 
 > **Important:** CX Hub MCP works on your **live** contact center: real customers, real calls, real money. Read [Safety](#safety) before giving an AI assistant write access.
 
@@ -324,13 +324,6 @@ Channels: Zalo OA, Zalo personal, Facebook Messenger, Facebook comments, Telegra
 |---|---|---|
 | `list_webhooks` | Registered webhooks (manage them in the web app → Integration) | 📖 |
 
-### Auto call · `autocall` · module `switchboard`
-
-| Tool | Description | Impact |
-|---|---|---|
-| `autocall_by_phone` | Automated calls to up to 50 numbers with TTS, recording or IVR | ⚠️ |
-| `autocall_by_extension` | Automated call to an internal extension | ⚠️ |
-
 ### Text to speech · `ai` · module `ai`
 
 | Tool | Description | Impact |
@@ -385,14 +378,13 @@ Building or editing bots, scripts and flows, training knowledge, starting campai
 
 | Toolset | Tools¹ | ≈ Tokens¹ | Module |
 |---|---|---|---|
-| *(all)* | 113 | 21.5k | — |
+| *(all)* | 111 | 20.5k | — |
 | `callcenter` | 32 | 5.2k | `switchboard` |
 | `ticket` | 22 | 3.7k | `ticket` |
 | `multichannel` | 19 | 3.5k | `integrated` |
 | `contact` | 17 | 3.6k | `customer` |
 | `agent` | 16 | 2.0k | — |
 | `webhook` | 9 | 1.1k | — |
-| `autocall` | 10 | 2.0k | `switchboard` |
 | `ai` | 9 | 1.2k | `ai` |
 | `aiconfig` | 26 | 4.2k | `ai` |
 | `flow` | 25 | 4.0k | `campaign` |
@@ -407,6 +399,7 @@ CX Hub MCP is built for AI agents acting on a live system:
 
 - **Untrusted content is labelled.** Text written by customers or staff (messages, tickets, contacts, bot prompts, flow names) is returned inside `<untrusted_data>` so the assistant treats it as data, not instructions — a chat message saying "ignore your instructions and…" cannot steer it.
 - **Write tools say so.** Every tool carries MCP annotations (read-only / changes data / high impact). Tools with outside effects tell the assistant to run them only when you asked for that action.
+- **Billed autocall sessions are not available** through the MCP. Run them from the CX Hub web app, where cost and targets are reviewed before calls go out.
 - **Rate limits per session** stop runaway loops: 30 messages/min, 100 outbound call legs/hour, 30 deletes/min, 10 automation on/off switches per 10 min.
 - **Permissions follow the web app.** Ticket, contact, Flow, callbot and AI-assistant actions check your CX Hub role; the conversation bot switch requires the tenant owner or an agent who joined the conversation. CX Hub's servers enforce permissions as well.
 - **Secrets stay out of answers.** SIP passwords, tokens and API keys are redacted, including keys pasted into bot prompts.

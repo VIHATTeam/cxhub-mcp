@@ -2,6 +2,11 @@
 
 All notable changes to CX Hub MCP are documented here.
 
+## [1.6.0] - 2026-12-08
+
+### Removed
+- Auto call tools (`autocall_by_phone`, `autocall_by_extension`) and the `autocall` toolset. Automated calls are billed per call, so they now run only from the CX Hub web app, where cost and targets are reviewed first. Single agent calls (`click_to_call`) are unchanged.
+
 ## [1.5.1] - 2026-12-08
 
 ### Added
