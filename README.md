@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/npm/cxhub-mcp@1/assets/cxhub-mcp.png" alt="CX Hub MCP" width="600" />
+  <img src="assets/cxhub-mcp.png" alt="CX Hub MCP" width="600" />
 </p>
 
 <p align="center">
