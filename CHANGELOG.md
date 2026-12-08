@@ -2,6 +2,13 @@
 
 All notable changes to CX Hub MCP are documented here.
 
+## [1.5.1] - 2026-12-08
+
+### Added
+- CX Hub MCP logo in the README.
+
+No changes to tools or behaviour.
+
 ## [1.5.0] - 2026-12-08
 
 First release of CX Hub MCP.

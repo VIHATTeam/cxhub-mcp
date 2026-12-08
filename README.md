@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="https://cdn.jsdelivr.net/npm/cxhub-mcp@1/assets/cxhub-mcp.png" alt="CX Hub MCP" width="600" />
+</p>
+
+<p align="center">
   <a href="https://www.npmjs.com/package/cxhub-mcp"><img src="https://img.shields.io/npm/v/cxhub-mcp.svg" alt="npm version" /></a>
 </p>
 
