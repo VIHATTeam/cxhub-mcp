@@ -1,0 +1,51 @@
+{
+  "name": "cxhub-mcp",
+  "version": "1.5.0",
+  "description": "MCP server for CX Hub - Call Center, Ticket, Contact, Multi-Channel (Zalo, Facebook, Telegram, LiveTalk), AI chatbot & SmartAgent, Flow automation, Auto Call",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "cxhub-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "callcenter",
+    "voip",
+    "zalo",
+    "facebook",
+    "telegram",
+    "livetalk",
+    "ticket",
+    "multichannel",
+    "ai",
+    "tts",
+    "chatbot",
+    "callbot",
+    "crm",
+    "claude",
+    "cursor",
+    "windsurf",
+    "cxhub"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VIHATTeam/cxhub-mcp.git"
+  },
+  "homepage": "https://github.com/VIHATTeam/cxhub-mcp#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "axios": "^1.21.1",
+    "zod": "^3.25.0"
+  }
+}
